@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smooth Image Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>My Image Gallery</h1>
+
+<!-- Filter Buttons -->
+<div class="filters">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('city')">City</button>
+  <button onclick="filterImages('animals')">Animals</button>
+</div>
+
+<!-- Gallery -->
+<div class="gallery">
+  <!-- Nature -->
+  <img src="https://picsum.photos/id/1018/600/400" class="image nature">
+  <img src="https://picsum.photos/id/1015/600/400" class="image nature">
+  <img src="https://picsum.photos/id/1016/600/400" class="image nature">
+  <img src="https://picsum.photos/id/1021/600/400" class="image nature">
+
+  <!-- City -->
+  <img src="https://picsum.photos/id/1019/600/400" class="image city">
+  <img src="https://picsum.photos/id/1020/600/400" class="image city">
+  <img src="https://picsum.photos/id/1031/600/400" class="image city">
+  <img src="https://picsum.photos/id/1043/600/400" class="image city">
+
+  <!-- Animals -->
+  <img src="https://picsum.photos/id/237/600/400" class="image animals">
+  <img src="https://picsum.photos/id/433/600/400" class="image animals">
+  <img src="https://picsum.photos/id/593/600/400" class="image animals">
+  <img src="https://picsum.photos/id/659/600/400" class="image animals">
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <button class="prev">&#10094;</button>
+  <img class="lightbox-img">
+  <button class="next">&#10095;</button>
+</div>
+
+<script src="Imagegallery.js"></script>
+</body>
+</html>
